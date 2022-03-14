@@ -5,7 +5,7 @@
 | id            | serial      |  primary key, not null  |
 | username | string(50)  | not null, unique |
 | email | string | not null, unique |
-| hashedPassword| string | not null|
+| hashed_password| string | not null|
 | profile_pic_src | text | not null |
 
 
@@ -14,8 +14,8 @@
 | name | data type | constraints |
 | ------------- | ------------- | --------------- |
 | id            | serial      |  primary key, not null  |
-| img_src | text | not null |
-| text | text | nullable |
+| img_src | text
+| text_content | text | nullable |
 | userId | integer | not null, foreign key references Users |
 | createdAt | datetime | not null |
 
@@ -42,5 +42,6 @@
 
 | name | data type | constraints |
 | ------------- | ------------- | --------------- |
+| id            | serial      |  primary key, not null  |
 | followedId | integer | not null, foreign key references Users |
 | followerId | integer | not null, foreign key references Users |
