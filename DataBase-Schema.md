@@ -1,3 +1,5 @@
+![The Main Feed (1)](https://user-images.githubusercontent.com/52753308/158271837-3b83210b-d6ad-452b-b5cf-a46a59b336f5.png)
+
 ## Users
 
 | name | data type | constraints |
@@ -45,5 +47,3 @@
 | id            | serial      |  primary key, not null  |
 | followedId | integer | not null, foreign key references Users |
 | followerId | integer | not null, foreign key references Users |
-
-![The Main Feed (1)](https://user-images.githubusercontent.com/52753308/158271837-3b83210b-d6ad-452b-b5cf-a46a59b336f5.png)
