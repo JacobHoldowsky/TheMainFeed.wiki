@@ -1,4 +1,4 @@
-![The Main Feed (1)](https://user-images.githubusercontent.com/52753308/158271837-3b83210b-d6ad-452b-b5cf-a46a59b336f5.png)
+![The Main Feed (2)](https://user-images.githubusercontent.com/52753308/158473079-921ea065-6807-4f72-9c6c-8910d991f8e2.png)
 
 ## Users
 
