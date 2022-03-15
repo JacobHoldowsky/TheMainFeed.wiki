@@ -1,31 +1,39 @@
 # Authentication
 
-* Users can sign up in order to create an account with which they can post, comment, like and follow
-* Users can log in in order to access their accounts
-* Users can log in as a demo user in order to demo the website without the need to sign up
+* C: As a new user, I'd like to sign up in order to connect with friends and family
+* R: As a current user, I'd like to login to see my posts and my friends' posts
+* As an unauthorized user, I'd like to be able to login as a demo user to try out the website
 
 # Posts
 
-* Users can Create Posts in order to share their thoughts and ideas with the world
-* Users can Read Posts in order to be entertained and informed
-* Users can Update their own Posts in order to edit previously created posts that contain unwanted data
-* Users can Delete Posts in order to remove unwanted Posts
+As a current, logged-in user...
+
+* C: I'd like to make posts in order to share my thoughts and ideas with the world
+* R: I'd like to read my friends' and family's posts to stay connected
+* U: I'd like to update my posts change any unwanted information
+* D: I'd like to delete my posts if I change my mind about them
 
 # Comments
 
-* Users can Create Comments in order to express their thoughts on a particular post
-* Users can Read Comments in order to read other users' thoughts about a particular post
-* Users can Update their own Comments in order to correct errors or revise their comments
-* Users can Delete Comments to entirely remove unwanted comments
+As a current, logged-in user...
+
+* C: I'd like to post comments in order to express my thoughts about a particular post
+* R: I'd like to read other users' comments about a particular post to see what they think about this post
+* U: I'd like to update my comments in order to correct errors or revise the wording
+* D: I'd like to delete my comments if I change my mind about commenting on a post
 
 # Likes
 
-* Users can Create Likes in order to express their positive feelings about a post
-* Users can Read Likes in order to see how other users feel about a post
-* Users can Delete Likes in order to remove previously liked posts
+As a current, logged-in user...
+
+* C: I'd like to like a post in order to express my positive feelings about it
+* R: I'd like to see how many likes a post has and who has liked it in order to see how other users feel about it
+* D: I'd like to unlike a post if I change my mind
 
 # Follows
 
-* Users can Create Follows in order to follow users whose posts they would like to see on their feed
-* Users can Read Follows in order to see who is following whom
-* Users can Delete Follows in order to unfollow previously followed users and remove their posts from their main feed
+As a current, logged-in user...
+
+* C: I'd like to follow my friends in order that their posts populate my main feed
+* R: I'd like to see who I follow and also who is following whom
+* D: I'd like to unfollow users whose posts I'd like to remove from my main feed
