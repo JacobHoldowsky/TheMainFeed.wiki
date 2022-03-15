@@ -29,7 +29,7 @@
 * `POST /likes`: add a like
 * `DELETE /likes/<int:like_id>`: delete a like
 
-#Follows
+# Follows
 
 * `GET /<int:user_id>/followers`: get all the followers of a user
 * `GET /<int:user_id>/follows`: get all the users a user follows
