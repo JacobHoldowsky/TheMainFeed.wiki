@@ -2,7 +2,7 @@
 
 * C: As a new user, I'd like to sign up in order to connect with friends and family
 * R: As a current user, I'd like to login to see my posts and my friends' posts
-* As an unauthorized user, I'd like to be able to login as a demo user to try out the website
+* R: As an unauthorized user, I'd like to be able to login as a demo user to try out the website
 
 # Posts
 
