@@ -1,5 +1,3 @@
-# MVPs:
-
 # Authentication
 
 * Users can sign up in order to create an account with which they can post, comment, like and follow
