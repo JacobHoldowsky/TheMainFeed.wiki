@@ -6,6 +6,8 @@
 | ------------- | ------------- | --------------- |
 | id            | serial      |  primary key, not null  |
 | username | string(50)  | not null, unique |
+| first_name | string(50)  | not null |
+| last_name | string(50)  | not null |
 | email | string | not null, unique |
 | hashed_password| string | not null|
 | profile_pic_src | text | not null |
