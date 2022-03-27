@@ -4,34 +4,31 @@
 
 # Auth/Users
 
-* `GET /signup` get the signup form
-* `POST /signup` create an account
-* `GET /login` get the login in form
-* `POST /login` login to the site
+* `GET api/auth`: Authenticates a user
+* `POST api/auth/signup`: Creates a new user and logs them in
+* `POST api/auth/login`: Logs a user in
+* `GET api/auth/logout`: Logs a user out
+* `GET api/auth/unauthorized`: Logs a user out Returns unauthorized JSON when flask-login authentication fails
+
 
 # Posts
 
-* `GET /posts`: get a list of all posts of the users you follow
-* `GET /posts/<int:post_id>`: get the details of a particular post
-* `POST /posts`: make a new post
-* `PUT /posts/<int:post_id>`: edit the details of a post
-* `DELETE /posts/<int:post_id>`: delete a post with all associated records
+* `GET /api/posts`: Gets a list of all followed posts
+* `GET /api/posts/<int:post_id>`: Gets a post detail page
+* `POST /api/posts`: Creates a post
+* `POST /api/posts/<int:post_id>`: Updates a post
+* `DELETE /api/posts/<int:post_id>`: Deletes a post
 
 # Comments
 
-* `GET /<int:post_id>/comments`: get all the comments for a post
-* `PUT /comments`: edit the text of a comment
-* `DELETE /comments/<int:comment_id>`: delete a comment
-
-# Likes
-
-* `GET /<int:post_id>/likes`: get all the likes for a post
-* `POST /likes`: add a like
-* `DELETE /likes/<int:like_id>`: delete a like
+* `GET api/comments/<int:post_id>`: Gets all comments for a post
+* `POST api/comments/<int:post_id>`: Creates a comment
+* `POST api/comments/<int:post_id>/edit`: Updates a comment
+* `DELETE api//comments/<int:comment_id>`: Deletes a comment
 
 # Follows
 
-* `GET /<int:user_id>/followers`: get all the followers of a user
-* `GET /<int:user_id>/follows`: get all the users a user follows
-* `POST /follows`: add a follow
-* `DELETE /follows/<int:follow_id>`: delete a follow
+* `GET api/follows/<int:user_id>/followeds`: Gets all the followeds of a user
+* `GET api/follows/<int:user_id>/followers`: Gets all of a user's followers
+* `POST api/follows/<int:user_id>/follow`: Creates a follow
+* `POST api/follows/<int:user_id>/unfollow`: Deletes a follow
