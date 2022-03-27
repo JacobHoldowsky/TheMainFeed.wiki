@@ -12,6 +12,4 @@ Logged in users are directed to the main feed which displays posts of their own 
 
 4: Users can Create/Read/Delete/Update 'Comments'
 
-5: Users can Read/Update 'Likes'
-
-6: Users can Create/Delete 'Follows'
+5: Users can Create/Delete 'Follows'
