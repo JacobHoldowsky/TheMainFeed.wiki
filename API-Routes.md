@@ -1,6 +1,6 @@
 # Splash
 
-* `GET /` this is the home page where a user can signup, login or login as a demo user
+* `GET /` Gets home page where a user can signup, login or login as a demo user
 
 # Auth/Users
 
