@@ -4,18 +4,15 @@
 
 # Sign up
 
-![image](https://user-images.githubusercontent.com/52753308/160295164-24f217ad-23f0-4464-a522-fda9a3e4e567.png)
-
+![image](https://user-images.githubusercontent.com/52753308/160295187-a53ee812-5033-400e-b5a6-9db24a27feff.png)
 
 # Main feed
 
 ![image](https://user-images.githubusercontent.com/52753308/160295131-86cb5962-fd2e-4ada-9b40-ae1d6ac12cec.png)
 
-
 # Post Detail
 
 ![image](https://user-images.githubusercontent.com/52753308/160295148-6b6f3407-2968-4789-a649-db669d0e0750.png)
-
 
 # User Profile
 
