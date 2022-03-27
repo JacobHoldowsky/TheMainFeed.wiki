@@ -1,4 +1,4 @@
-![The Main Feed (2)](https://user-images.githubusercontent.com/52753308/158473079-921ea065-6807-4f72-9c6c-8910d991f8e2.png)
+![The Main Feed (3)](https://user-images.githubusercontent.com/52753308/160292970-b2f460f5-be8a-4e2b-8ebe-47c79deaa1f6.png)
 
 ## Users
 
@@ -29,15 +29,6 @@
 | ------------- | ------------- | --------------- |
 | id            | serial      |  primary key, not null  |
 | text | text | not null |
-| userId | integer | not null, foreign key references Users |
-| postId | integer | not null, foreign key references Posts |
-
-
-## Likes
-
-| name | data type | constraints |
-| ------------- | ------------- | --------------- |
-| id            | serial      |  primary key, not null  |
 | userId | integer | not null, foreign key references Users |
 | postId | integer | not null, foreign key references Posts |
 
