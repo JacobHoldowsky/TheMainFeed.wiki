@@ -22,14 +22,6 @@ As a current, logged-in user...
 * U: I'd like to update my comments in order to correct errors or revise the wording
 * D: I'd like to delete my comments if I change my mind about commenting on a post
 
-# Likes
-
-As a current, logged-in user...
-
-* C: I'd like to like a post in order to express my positive feelings about it
-* R: I'd like to see how many likes a post has and who has liked it in order to see how other users feel about it
-* D: I'd like to unlike a post if I change my mind
-
 # Follows
 
 As a current, logged-in user...
