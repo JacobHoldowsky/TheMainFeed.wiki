@@ -1,15 +1,32 @@
 # MVP
 
-1: Hosting on Heroku
+## Hosting on Heroku
+The App is deployed on Heroku
 
-2: User Authorization/Signup/Login
+## User Authorization
+
 Users can sign up, log in, and log out.
 Users can use a demo log in to try the site.
 Users can only access the site after logging in.
-Logged in users are directed to the main feed which displays posts of their own and those they follow.
+Logged in users are directed to the main feed which displays their own and the posts of those they follow.
 
-3: Users can Create/Read/Update/Delete 'Posts'
+## CRUD Posts
 
-4: Users can Create/Read/Delete/Update 'Comments'
+Users can create posts.
+Users can see their own posts and other users' posts
+Users can update their own posts
+Users can delete their own posts
 
-5: Users can Create/Delete 'Follows'
+## CRUD Comments
+
+Users can create comments.
+Users can see their own comments and other users' comments
+Users can update their own comments
+Users can delete their own comments
+
+## CRD Follows
+
+Users can follow users
+Users can see how many followers a user has
+Users can see how many people a user follows
+Users can unfollow users they currently follow
